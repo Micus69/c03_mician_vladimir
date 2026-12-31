@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a82b7c08-275c-48af-bba7-926db237ff65" name="Changes" comment="" />
+    <list default="true" id="a82b7c08-275c-48af-bba7-926db237ff65" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/README.md" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,6 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Micus69"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Micus69/c03_mician_vladimir.git",
+    "accountId": "95c1bc88-0a74-404f-82fa-3804a7d0dd06"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
@@ -152,7 +167,7 @@
       <option name="presentableId" value="Default" />
       <updated>1798565807994</updated>
       <workItem from="1798565809158" duration="13363000" />
-      <workItem from="1798740194857" duration="9320000" />
+      <workItem from="1798740194857" duration="9420000" />
     </task>
     <servers />
   </component>
