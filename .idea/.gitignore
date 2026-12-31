@@ -1,0 +1,25 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Java
+*.class
+
+# Build directories
+out/
+bin/
+build/
+target/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
